@@ -1,76 +1,65 @@
 # 🌿 GreenBasket – Sustainable E-Commerce for a Greener Tomorrow
 
-🔗 **GitHub Repo:** https://github.com/shahil8848/GreenBasket-Style-1-  
-🌍 **Live Site:** https://greenbasket-final.vercel.app/  
-👤 **LinkedIn:** https://www.linkedin.com/in/shahil-bhusal8848  
+🔗 **GitHub Repo:** [https://github.com/shahil8848/GreenBasket-stripe-only-integration-.git](https://github.com/shahil8848/GreenBasket-stripe-only-integration-.git)  
+👤 **LinkedIn:** [Shahil Bhusal](https://www.linkedin.com/in/shahil-bhusal8848)
 
 ---
 
-GreenBasket is a modern full-stack e-commerce web application focused on promoting sustainable and eco-friendly shopping. It allows users to explore and purchase ethically sourced products such as hemp bags, hemp oils, locally handcrafted goods, and other eco-conscious items — all through a seamless and responsive user experience.
+GreenBasket is a modern full-stack e-commerce web application dedicated to promoting sustainable and eco-friendly shopping. It empowers users to explore and purchase ethically sourced products such as hemp bags, hemp oils, locally handcrafted goods, and other eco-conscious items — all through a seamless, responsive, and user-friendly experience.
 
-This platform is developed using cutting-edge technologies such as **Next.js**, **Tailwind CSS**, **Clerk** for authentication, **MongoDB Atlas** for database management, **Cloudinary** for image handling, and **Inngest** for background event processing. The application is deployed on **Vercel**, ensuring fast, scalable performance.
+Built with the latest technologies including **Next.js**, **Tailwind CSS**, **Clerk** for authentication, **MongoDB Atlas** for database management, **Cloudinary** for image optimization, and **Inngest** for background event processing, GreenBasket is deployed on **Vercel** to ensure fast and scalable performance.
 
 ---
-📸 **Check out the [`screenshot`] folder to view screenshots of the website.**
 
 ## ✨ Key Features
 
-- Fully responsive and minimal UI using Tailwind CSS.
-- User registration, login, and session management with Clerk.
-- Secure and efficient product creation and listing with form validation.
-- Multi-image upload and management via Cloudinary.
-- Background task processing such as event tracking or async jobs using Inngest.
-- MongoDB Atlas for fast, flexible, and scalable cloud database storage.
-- Real-time toast notifications for success and error handling.
-- Categorized products including Hemp Bags, Hemp Oils, Local Artisan, and Eco-Friendly items.
-- Logout integration and protected routes using Clerk’s SDK.
-- Clean and accessible codebase ready for scale and future enhancements.
+- Fully responsive, minimal UI crafted with Tailwind CSS  
+- Secure user registration, login, and session management using Clerk  
+- Efficient product creation and listing with robust form validation  
+- Multi-image upload and optimized delivery via Cloudinary  
+- Background task processing for event tracking and async jobs with Inngest  
+- Scalable cloud database powered by MongoDB Atlas  
+- Real-time success and error notifications with React Hot Toast  
+- Categorized products including Hemp Bags, Hemp Oils, Local Artisan, and Eco-Friendly items  
+- Protected routes and logout integration using Clerk’s SDK  
+- Clean, maintainable, and scalable codebase ready for future growth  
 
 ---
 
 ## 🛠️ Tech Stack Used
 
-This project leverages:
-
-- **Next.js** for frontend and backend in one framework.
-- **Tailwind CSS** for styling.
-- **Clerk** for secure, modern authentication and user management.
-- **MongoDB Atlas** for storing products and user data.
-- **Cloudinary** for optimized image uploads and delivery.
-- **Inngest** to run background tasks (e.g., queueing events or emails).
-- **Axios** for API communication.
-- **React Hot Toast** for user notifications.
-- **Vercel** for fast, global deployment and CI/CD.
-
----
-
-## 📁 Environment Variables
-
-All required environment variables for this project have been documented in the `.env.example` file.  
-To get started, copy `.env.example` to `.env.local` and provide your own credentials.
+- **Next.js** — Frontend and backend framework  
+- **Tailwind CSS** — Styling and responsive design  
+- **Clerk** — Secure authentication and user management  
+- **MongoDB Atlas** — Cloud database storage  
+- **Cloudinary** — Image upload and optimization  
+- **Inngest** — Background task processing  
+- **Axios** — API communication  
+- **React Hot Toast** — Real-time notifications  
+- **Vercel** — Fast, global deployment and CI/CD  
 
 ---
 
 ## 🚀 Getting Started Locally
 
-To run this project on your local machine:
+To run GreenBasket locally:
 
-1. Clone the repository:  
-   `git clone https://github.com/shahil8848/GreenBasket-Style-1-.git`
+1. **Clone the repository**  
 
-2. Navigate to the project directory:  
-   `cd GreenBasket-Style-1-`
+   git clone https://github.com/shahil8848/GreenBasket-stripe-only-integration-.git
+Navigate into the project directory
 
-3. Install dependencies:  
-   `npm install`
+cd GreenBasket-stripe-only-integration-
+Install dependencies
 
-4. Create a `.env.local` file using the structure in `.env.example` and provide your actual credentials.
+npm install
+Set up environment variables
+Copy .env.example to .env.local and update with your credentials.
 
-5. Run the development server:  
-   `npm run dev`
+Start the development server
 
-6. Visit `http://localhost:3000` in your browser to use the app.
+npm run dev
+Open your browser
+Visit http://localhost:3000 to view the app.
 
----
-
-> _GreenBasket is more than just a shopping platform – it’s a mission to support sustainable choices and empower local artisans. Let's build a greener tomorrow, one product at a time._
+GreenBasket is more than just a shopping platform – it’s a mission to support sustainable choices and empower local artisans. Let's build a greener tomorrow, one purchase at a time.
